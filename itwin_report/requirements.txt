@@ -1,0 +1,16 @@
+# iTwin Report Generator - Dependencies
+# =====================================
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+requests>=2.28.0          # HTTP client for API calls
+python-dotenv>=1.0.0      # Environment variable management
+
+# Report generation
+markdown>=3.4.0           # Markdown to HTML conversion (for PDF)
+
+# Optional: PDF export (uncomment if you want PDF support)
+# Note: WeasyPrint requires additional system dependencies.
+# See: https://doc.courtbouillon.org/weasyprint/stable/first_steps.html
+weasyprint>=59.0          # PDF generation from HTML
+
